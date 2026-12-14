@@ -45,7 +45,6 @@ chapter-name/
 ├── notes.md          # concepts explained simply, with example outputs
 ├── assignment.md     # practice questions (answers hidden in expandable sections)
 ├── mini-project.md   # apply the chapter to a growing project
-├── leetcode.md       # extra practice problems (where relevant)
 └── sql/              # runnable .sql files for every example and solution
 ```
 
